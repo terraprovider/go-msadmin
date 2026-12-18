@@ -1,11 +1,11 @@
 module github.com/terraprovider/go-msadmin
 
-go 1.26
+go 1.26.0
 
 require (
 	github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1
 	github.com/andybalholm/brotli v1.3.0
-	software.sslmate.com/src/go-pkcs12 v0.7.4
+	software.sslmate.com/src/go-pkcs12 v0.8.0
 )
 
 require (
